@@ -12,9 +12,5 @@
 4. Abre la app en: http://localhost:8080
 5. pgAdmin: http://localhost:5050 (admin@demo.com / admin123)
 
-## Dump de BD
-```
-docker exec -t libreria_db pg_dump -U libreria_user -d libreria_db > dump_libreria.sql
-```
 
-Incluye `dump_libreria.sql` en tu ZIP de entrega.
+
